@@ -1,9 +1,36 @@
 .env
 .env.*
-!.env.example
+!/.env.example
 
 /vendor/
 /backend/vendor/
+
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Local images and video
+*.avif
+*.bmp
+*.gif
+*.heic
+*.ico
+*.jpeg
+*.jpg
+*.png
+*.svg
+*.tif
+*.tiff
+*.webp
+*.avi
+*.mkv
+*.mov
+*.mp4
+*.webm
+
+# Generated models and training output
+*.joblib
+/ai-forecast/models/model_metrics.json
 
 /bootstrap/cache/*
 !/bootstrap/cache/.gitkeep
