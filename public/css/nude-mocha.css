@@ -1,0 +1,432 @@
+
+:root {
+    --matcha-primary: #88654E;
+    --matcha-hover: #654630;
+    --matcha-secondary: #DCC2AC;
+    --matcha-soft: #F0E1D2;
+    --matcha-background: #F6EEE5;
+    --matcha-card: #FFF9F3;
+    --matcha-accent: #AD825E;
+    --matcha-accent-ink: #79543B;
+    --matcha-text: #473427;
+    --matcha-muted: #756052;
+    --matcha-border: #E1CEBD;
+
+    --sage: #88654E;
+    --sage-dark: #654630;
+    --sage-deep: #543A2C;
+    --sage-light: #DCC2AC;
+    --sage-soft: #F0E1D2;
+
+    --cream: #F6EEE5;
+    --cream-light: #FFF9F3;
+    --cream-dark: #EBDDCE;
+
+    --white: #FFF9F3;
+    --ivory: #FFF9F3;
+
+    --text-main: #473427;
+    --text: #473427;
+    --charcoal: #473427;
+    --text-muted: #756052;
+    --text-soft: #756052;
+    --text-light: #9A8575;
+
+    --border: #E1CEBD;
+    --border-color: #E1CEBD;
+    --border-subtle: #EBDDCF;
+    --accent-gold: #C39A73;
+}
+
+/* =========================================
+   1. NEN TRANG
+========================================= */
+
+body {
+    background-color: #F6EEE5 !important;
+    color: #473427;
+}
+
+/* =========================================
+   2. THANH MENU
+========================================= */
+
+body .site-header,
+body .main-nav {
+    background: #88654E !important;
+}
+
+body .site-header .main-nav a,
+body .site-header .nav-icon-btn,
+body .site-header .menu-toggle,
+body .site-header .logo-script,
+body .site-header .logo-sub,
+body .site-header .avatar-btn {
+    color: #FFF9F3;
+}
+
+body .site-header .main-nav a.active::after {
+    background-color: #FFF9F3;
+}
+
+body .site-header .badge-count {
+    background: #BB906D !important;
+    color: #FFFFFF;
+}
+
+/* =========================================
+   3. BANNER TRANG CHU
+========================================= */
+
+body .hero.romantic-hero {
+    background: #F6EEE5 !important;
+    color: #473427 !important;
+}
+
+body .romantic-slide__headline {
+    color: #896145 !important;
+}
+
+body .romantic-hero h1 {
+    color: #473427 !important;
+}
+
+body .romantic-hero__eyebrow,
+body .romantic-slide__detail-number,
+body .romantic-hero__playback {
+    color: #654630 !important;
+}
+
+/* =========================================
+   4. NUT KHAM PHA
+========================================= */
+
+body .romantic-hero__primary {
+    background: #A67B58 !important;
+    border-color: #A67B58 !important;
+    color: #FFF9F3 !important;
+}
+
+body .romantic-hero__primary:hover {
+    background: #654630 !important;
+    border-color: #654630 !important;
+}
+
+body .romantic-hero__story {
+    color: #654630 !important;
+    border-bottom-color: #A67B58 !important;
+}
+
+/* =========================================
+   5. THANH CHON BANH CAROUSEL
+========================================= */
+
+body .romantic-hero__selector {
+    background: #E9D4C0 !important;
+    border-color: #DCC2AC !important;
+}
+
+body .romantic-hero__thumb {
+    color: #654630 !important;
+}
+
+body .romantic-hero__thumb[aria-current="true"] {
+    background: #FFF9F3 !important;
+    border-color: #A67B58 !important;
+}
+
+body .romantic-hero__playback button {
+    background: #FFF9F3 !important;
+    border-color: #C7A68D !important;
+    color: #654630 !important;
+}
+
+body .romantic-hero__shadow {
+    background-color: #65463040 !important;
+}
+
+/* =========================================
+   6. DANH MUC SAN PHAM
+========================================= */
+
+body .categories,
+body .story,
+body .why-us {
+    background-color: #FFF9F3 !important;
+}
+
+body .products,
+body .quality {
+    background-color: #F6EEE5 !important;
+}
+
+body .category-card,
+body .product-card,
+body .quality-item,
+body .why-card {
+    background-color: #FFF9F3 !important;
+    border-color: #E1CEBD !important;
+}
+
+body .category-card::after,
+body .quality-item::after,
+body .why-card::after {
+    background: rgba(199, 166, 141, 0.16) !important;
+}
+
+/* =========================================
+   7. ICON DANH MUC
+========================================= */
+
+body .category-icon,
+body .quality-item > span,
+body .why-icon {
+    background: #EDDDCE !important;
+    color: #7C5942 !important;
+}
+
+body .category-card:hover .category-icon,
+body .why-card:hover .why-icon {
+    background: #88654E !important;
+    color: #FFF9F3 !important;
+}
+
+/* =========================================
+   8. BANNER PHU
+========================================= */
+
+body .feature-banner,
+body .newsletter {
+    background: #76533E !important;
+    color: #FFF9F3;
+}
+
+/* =========================================
+   9. NUT BAM CHUNG
+========================================= */
+
+body .btn-primary,
+body .btn-add-cart,
+body .add-cart-btn,
+body .primary-button,
+body .btn-submit-contact,
+body .btn-submit-order,
+body .voucher-apply-btn,
+body .qr-confirm-btn,
+body .submit-button {
+    background: #A67B58 !important;
+    border-color: #A67B58 !important;
+    color: #FFF9F3 !important;
+}
+
+body .btn-primary:hover:not(:disabled),
+body .btn-add-cart:hover:not(:disabled),
+body .add-cart-btn:hover:not(:disabled),
+body .primary-button:hover:not(:disabled),
+body .submit-button:hover:not(:disabled) {
+    background: #654630 !important;
+    border-color: #654630 !important;
+}
+
+/* =========================================
+   10. TAB VA PHAN TRANG
+========================================= */
+
+body .tab-btn.active,
+body .pagination-btn.active,
+body .page-btn.active,
+body .review-filter.active,
+body .topic-pill.active,
+body .size-btn.active {
+    background: #88654E !important;
+    border-color: #88654E !important;
+    color: #FFF9F3 !important;
+}
+
+/* =========================================
+   11. FORM NHAP LIEU
+========================================= */
+
+body input,
+body select,
+body textarea {
+    accent-color: #88654E;
+}
+
+body input:focus,
+body select:focus,
+body textarea:focus {
+    border-color: #A67B58 !important;
+}
+
+/* =========================================
+   12. FOOTER
+========================================= */
+
+body .site-footer {
+    background-color: #FFF9F3 !important;
+    border-top-color: #E1CEBD;
+}
+
+body .site-footer a:hover {
+    color: #88654E !important;
+}
+
+/* =========================================
+   13. CHATBOT
+========================================= */
+
+body .strawberry-chat.strawberry-chat {
+    --chat-primary: #88654E;
+    --chat-hover: #654630;
+    --chat-cream: #F6EEE5;
+    --chat-ink: #473427;
+    --chat-border: #E1CEBD;
+}
+
+body .strawberry-chat__launcher,
+body .strawberry-chat__header {
+    background-color: #88654E !important;
+}
+
+body .strawberry-chat__panel,
+body .strawberry-chat__bubble,
+body .strawberry-chat__suggestions button {
+    background-color: #FFF9F3 !important;
+}
+
+body .strawberry-chat__bubble--user,
+body .strawberry-chat__suggestions button:hover {
+    background-color: #EDDDCE !important;
+}
+
+/* =========================================
+   MAISON MOCHA - SORT DROPDOWN
+   Nude Brown Premium Style
+========================================= */
+
+/* Dropdown khi chưa mở */
+body .menu-page #sortSelect {
+    width: 100%;
+    background: #FFF9F3 !important;
+    color: #654630 !important;
+    border: 1px solid #DCC2AC !important;
+    border-radius: 16px !important;
+    padding: 10px 15px !important;
+    font-family: 'Outfit', sans-serif;
+    font-size: 14px;
+    cursor: pointer;
+    outline: none;
+    box-shadow: none !important;
+    transition: border-color 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+/* Khi rê chuột hoặc nhấn */
+body .menu-page #sortSelect:hover,
+body .menu-page #sortSelect:focus {
+    border-color: #A67B58 !important;
+    box-shadow: 0 0 0 3px
+        rgba(166, 123, 88, 0.10) !important;
+}
+
+/* Tùy chỉnh danh sách xổ xuống trên Chrome mới */
+@supports (appearance: base-select) {
+
+    body .menu-page #sortSelect,
+    body .menu-page #sortSelect::picker(select) {
+        appearance: base-select;
+    }
+
+    /* Khung danh sách */
+    body .menu-page #sortSelect::picker(select) {
+        background: #FFF9F3;
+        border: 1px solid #E1CEBD;
+        border-radius: 16px;
+        padding: 7px;
+        box-shadow: 0 12px 30px
+            rgba(78, 59, 49, 0.14);
+    }
+
+    /* Từng lựa chọn */
+    body .menu-page #sortSelect option {
+        background: #FFF9F3;
+        color: #654630;
+        border-radius: 10px;
+        padding: 12px 14px;
+        font-family: 'Outfit', sans-serif;
+        font-size: 14px;
+        cursor: pointer;
+    }
+
+    /* Hiệu ứng rê chuột */
+    body .menu-page #sortSelect option:hover,
+    body .menu-page #sortSelect option:focus {
+        background: #F1E2D5;
+        color: #654630;
+    }
+
+    /* Lựa chọn đang được chọn */
+    body .menu-page #sortSelect option:checked {
+        background: #E9D4C0;
+        color: #654630;
+        font-weight: 600;
+    }
+
+    /* Ẩn dấu tick mặc định */
+    body .menu-page #sortSelect option::checkmark {
+        display: none;
+    }
+
+    /* Mũi tên */
+    body .menu-page #sortSelect::picker-icon {
+        color: #88654E;
+        transition: transform 0.2s ease;
+    }
+
+    body .menu-page #sortSelect:open::picker-icon {
+        transform: rotate(180deg);
+    }
+}
+
+/* MAISON MOCHA - EMPTY FILTER BUTTON */
+
+.menu-page .empty-reset-btn {
+    margin-top: 22px;
+    padding: 13px 30px;
+
+    background: #A67B58;
+    color: #FFFFFF;
+
+    border: 1px solid #A67B58;
+    border-radius: 999px;
+
+    font-family: 'Outfit', sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+
+    cursor: pointer;
+    transition: background-color 0.25s ease,
+                border-color 0.25s ease;
+}
+
+.menu-page .empty-reset-btn:hover {
+    background: #88654E;
+    border-color: #88654E;
+}
+
+.menu-page .empty-state-icon {
+    color: #A67B58;
+}
+
+
+.empty-reset-btn {
+    font-family: Arial, sans-serif !important;
+    font-size: 15px !important;
+    font-weight: 600 !important;
+    font-style: normal !important;
+    letter-spacing: 0 !important;
+    word-spacing: normal !important;
+    text-transform: none !important;
+    white-space: nowrap;
+}

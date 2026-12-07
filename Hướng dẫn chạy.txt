@@ -1,0 +1,33 @@
+DB: Kết nối với MongoDB Compass (localhost:27017)
+Database: QL_CakeShop
+
+BE:
+B1: cd "C:\Users\minhchau\Downloads\Lavarel_BS-main\Lavarel_BS-main"
+
+B2: php artisan optimize:clear
+
+B3: php artisan serve --no-reload
+
+Lưu ý: Thay đổi đường dẫn theo máy. Chạy BE ở port 8000. Không cần chạy Laragon.
+
+Muốn test rating -> Chạy thêm file `backend/predict/app.py` nếu dự án có sử dụng chức năng này.
+
+Cấu hình .env
+
+APP_NAME="Maison Mocha"
+APP_URL=http://127.0.0.1:8000
+
+DB_CONNECTION=mongodb
+MONGODB_URI=mongodb://127.0.0.1:27017
+MONGODB_DATABASE=QL_CakeShop
+
+GOOGLE_CLIENT_ID=787607559292-feiimjnj99c224hj3nhqbb9ali8lgiki.apps.googleusercontent.com
+
+MAIL_MAILER=log
+MAIL_FROM_ADDRESS=noreply@maisonmocha.test
+MAIL_FROM_NAME="Maison Mocha Pâtisserie"
+
+SESSION_DRIVER=file
+CACHE_DRIVER=file
+
+Lưu ý: Giữ nguyên APP_KEY trong file .env. Chế độ MAIL_MAILER=log chưa gửi email thật.
